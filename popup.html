@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanCart</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <!-- ═══════════════════════════════════════════
+       HEADER
+       ═══════════════════════════════════════════ -->
+  <header class="header">
+    <img src="icons/icon48.png" alt="CleanCart" class="header-icon" />
+    <div class="header-text">
+      <h1 class="header-title">CleanCart</h1>
+      <p class="header-sub">Sponsored product blocker</p>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       GLOBAL MODE SELECTOR
+       ═══════════════════════════════════════════ -->
+  <section class="section">
+    <h2 class="section-title">Display mode</h2>
+    <div class="mode-selector" role="group" aria-label="Display mode">
+      <button id="btn-hide" class="mode-btn active" data-mode="hide" title="Completely remove sponsored cards from layout">
+        <span class="mode-icon">🚫</span>
+        <span class="mode-label">Hide</span>
+      </button>
+      <button id="btn-dim" class="mode-btn" data-mode="dim" title="Keep cards but show them dimmed with a Sponsored badge">
+        <span class="mode-icon">🔅</span>
+        <span class="mode-label">Dim + label</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       BANNER TOGGLE
+       ═══════════════════════════════════════════ -->
+  <section class="section">
+    <label class="toggle-row" for="toggle-banners">
+      <span class="toggle-info">
+        <span class="toggle-name">Also block banners &amp; video ads</span>
+        <span class="toggle-desc">Hides sponsored banners, carousels, and video units</span>
+      </span>
+      <span class="toggle-wrap">
+        <input type="checkbox" id="toggle-banners" class="toggle-input" />
+        <span class="toggle-track" aria-hidden="true"></span>
+      </span>
+    </label>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ═══════════════════════════════════════════
+       PER-SITE TOGGLES
+       ═══════════════════════════════════════════ -->
+  <section class="section">
+    <h2 class="section-title">Sites</h2>
+    <ul class="site-list" id="site-list">
+      <!-- Populated by popup.js -->
+    </ul>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       STATUS BAR
+       ═══════════════════════════════════════════ -->
+  <div class="status-bar" id="status-bar">Settings saved ✓</div>
+
+  <script src="sites.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
